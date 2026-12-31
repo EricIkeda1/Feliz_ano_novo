@@ -21,7 +21,7 @@ export function getNewYearCountdown(now = new Date()) {
   const { year } = getBrazilDateParts(now);
   const nextYear = year + 1;
 
-  // Brasilia is UTC-03:00. This avoids depending on the machine timezone.
+  // Brasília está no fuso UTC-03:00. Assim, o cálculo não depende do fuso da máquina.
   const target = new Date(Date.UTC(nextYear, 0, 1, 3, 0, 0));
   const remainingMs = Math.max(0, target.getTime() - now.getTime());
   const totalSeconds = Math.floor(remainingMs / 1000);
