@@ -58,4 +58,4 @@ A contagem regressiva considera o horário de Brasília (`America/Sao_Paulo`).
 
 ---
 
-Desenvolvido para celebrar novos começos. ✨
+Desenvolvido para celebrar novos começos. 
