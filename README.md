@@ -1,8 +1,8 @@
-# 🎆 Feliz Ano Novo API
+# 🎆 Feliz Ano Novo
 
-Uma API pequena desenvolvida com **Node.js, Express e TypeScript** para celebrar a chegada de um novo ano. O projeto funciona exclusivamente no backend, sem interface gráfica.
+Uma pequena API desenvolvida com **Node.js, Express e TypeScript** para celebrar a chegada de um novo ano. O projeto funciona exclusivamente no backend, sem interface gráfica.
 
-## Tecnologias
+## Tecnologias utilizadas
 
 - Node.js
 - TypeScript
@@ -28,9 +28,9 @@ npm run dev
 
 A API ficará disponível em `http://localhost:3000`.
 
-## Endpoints
+## Rotas disponíveis
 
-| Método | Endpoint | Descrição |
+| Método | Rota | Descrição |
 | --- | --- | --- |
 | GET | `/` | Informações da API |
 | GET | `/api/new-year` | Mensagem de Ano Novo |
@@ -39,14 +39,14 @@ A API ficará disponível em `http://localhost:3000`.
 | GET | `/api/new-year/quotes?limit=3` | Retorna até três frases |
 | GET | `/api/new-year/stats` | Estatísticas da virada |
 
-## Build e produção
+## Compilação e execução
 
 ```bash
 npm run build
 npm start
 ```
 
-## Verificação de tipos
+## Verificar os tipos
 
 ```bash
 npm run typecheck
